@@ -168,7 +168,6 @@ Explore the live platform at **[lockzi.net](https://lockzi.net)**.
 ![Stripe Connect](https://img.shields.io/badge/Stripe_Connect-0D1117?style=flat-square&logo=stripe&logoColor=635BFF)
 ![Stripe Elements](https://img.shields.io/badge/Stripe_Elements-0D1117?style=flat-square&logo=stripe&logoColor=635BFF)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-0D1117?style=flat-square&logo=cloudflare&logoColor=F38020)
-![Netlify](https://img.shields.io/badge/Netlify-0D1117?style=flat-square&logo=netlify&logoColor=00C7B7)
 ![Expo](https://img.shields.io/badge/Expo-0D1117?style=flat-square&logo=expo&logoColor=ffffff)
 ![React Native](https://img.shields.io/badge/React_Native-0D1117?style=flat-square&logo=react&logoColor=61DAFB)
 
