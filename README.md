@@ -233,8 +233,6 @@ Planned work aligned with Lockzi's active product roadmap:
 - [ ] **Cryptocurrency & Blockchain Payments** — On-chain cryptocurrency payment and creator payout rails across supported blockchain networks.
 - [ ] **Multi-Currency Conversion** — Automatic currency conversion and localized pricing for global buyers and creators.
 - [ ] **Companion Mobile App** — Ship the Expo / React Native creator and buyer mobile experience for iOS and Android.
-- [ ] **Production Database & Infrastructure Scaling** — Full PostgreSQL production deployment with Alembic migrations, Redis-backed distributed rate limiting, and cloud object storage.
-- [ ] **Verified Product Screenshots** — Capture and publish high-resolution screenshots of the live homepage, creator dashboard, uploader, storefronts, content viewer, and checkout flow.
 
 ---
 
