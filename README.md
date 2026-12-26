@@ -60,13 +60,21 @@ Instead of gating essential tools behind recurring monthly subscriptions or taki
 
 ## Product Showcase
 
-> **Notice:** Official application screenshots have not yet been committed to this repository. Visit **[lockzi.net](https://lockzi.net)** to explore the live platform directly.
+### Creator Dashboard & Content Upload
+
+<div align="center">
+  <img src="docs/screenshots/dashboard.png" alt="Lockzi Creator Dashboard — Upload Content" width="100%" />
+  <br />
+  <sub>Creator dashboard featuring multi-format uploads (Files, Text, Link, Gift Cards), live preview, orders, earnings, analytics, payouts, disputes, and support.</sub>
+</div>
+
+<br />
+
+> Additional product screenshots are being added. Visit **[lockzi.net](https://lockzi.net)** to explore the live platform directly.
 
 | Screen | What It Covers | Asset Slot |
 | :--- | :--- | :--- |
 | **Homepage** | Dark-first landing experience, platform comparison, supported payment providers, and creator onboarding entry points. | `docs/screenshots/homepage.png` *(placeholder)* |
-| **Creator Dashboard** | Unified workspace for content management, order tracking, revenue summaries, analytics charts, payouts, disputes, and support. | `docs/screenshots/dashboard.png` *(placeholder)* |
-| **Content Upload Interface** | Multi-format uploader supporting file bundles, locked text, protected links, gift codes, pricing modes, thumbnails, and blurred preview galleries. | `docs/screenshots/upload.png` *(placeholder)* |
 | **Content Viewing Page** | Shareable product pages (`/u/@username/l/<slug>`) with configurable blurred previews, pricing selectors, ratings, reviews, and unlocked file viewing. | `docs/screenshots/content-view.png` *(placeholder)* |
 | **Storefronts & Marketplace Discovery** | Public creator storefronts (`/u/@username`) with custom banners, accent themes, announcements, verified creator badges, and featured listings. | `docs/screenshots/storefront.png` *(placeholder)* |
 | **Checkout Interface** | Slide-out multi-item cart drawer and embedded **Stripe Elements** checkout with saved payment methods, instant order unlock, and invoices. | `docs/screenshots/checkout.png` *(placeholder)* |
