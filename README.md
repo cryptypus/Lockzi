@@ -60,46 +60,86 @@ Instead of gating essential tools behind recurring monthly subscriptions or taki
 
 ## Product Showcase
 
-### Creator Dashboard & Content Upload
+Explore the live platform at **[lockzi.net](https://lockzi.net)**.
 
-<div align="center">
-  <img src="docs/screenshots/dashboard.png" alt="Lockzi Creator Dashboard — Upload Content" width="100%" />
-  <br />
-  <sub>Creator dashboard.</sub>
-</div>
-
-<br />
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="docs/screenshots/dashboard.png" alt="Lockzi — Upload Content" width="100%" />
+      <br />
+      <strong>Upload Content</strong>
+      <br />
+      <sub>Multi-format uploader (Files, Text, Link, Gift Cards) with live preview.</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="docs/screenshots/analytics.png" alt="Lockzi — Creator Analytics" width="100%" />
+      <br />
+      <strong>Analytics</strong>
+      <br />
+      <sub>Views, sales, growth metrics, 7-day trend charts, and top-performing content.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="docs/screenshots/content.png" alt="Lockzi — My Content" width="100%" />
+      <br />
+      <strong>My Content</strong>
+      <br />
+      <sub>Manage locked, unlocked, and draft listings with views, sales, and pricing.</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="docs/screenshots/orders.png" alt="Lockzi — My Orders" width="100%" />
+      <br />
+      <strong>My Orders</strong>
+      <br />
+      <sub>Access purchased content, manage downloads, and leave buyer reviews.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="docs/screenshots/disputes.png" alt="Lockzi — Disputes" width="100%" />
+      <br />
+      <strong>Disputes</strong>
+      <br />
+      <sub>Track and resolve buyer disputes, chargebacks, and refund requests.</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="docs/screenshots/support.png" alt="Lockzi — Support" width="100%" />
+      <br />
+      <strong>Support</strong>
+      <br />
+      <sub>Built-in ticket management, appeals, FAQs, and direct support access.</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## Features
 
 ### Content Management
-- **Multi-Format Digital Products** — Publish downloadable files (PDFs, videos, images, and multi-file bundles up to 50 files / 800 MB for paid items, or 100 MB for free items), locked text posts, protected links, and digital gift codes with automated inventory tracking.
-- **Shareable Content Links & Storefronts** — Every listing receives a dedicated share link (`/u/@username/l/<slug>`) alongside a customizable creator storefront (`/u/@username`) featuring custom banners, accent colors, bios, announcements, and store popups.
-- **Configurable Blurred Previews** — Upload cover thumbnails and preview image galleries with adjustable blur levels so buyers can preview listings before unlocking.
-- **Flexible Pricing Models** — Support for fixed-price paid content, free downloads, *Set Your Own Price* with creator-defined minimums, and *Pay What You Want* voluntary contributions on free items.
+- **Multi-Format Uploads** — Sell files (PDFs, videos, images, bundles up to 50 files / 800 MB), locked text, protected links, and gift codes with stock tracking.
+- **Links & Storefronts** — Shareable product links and customizable creator storefronts with banners, accent colors, announcements, and popups.
+- **Blurred Previews** — Configurable thumbnails and blurred preview galleries before purchase.
+- **Flexible Pricing** — Fixed-price, free, *Set Your Own Price* (with minimums), and *Pay What You Want*.
 
 ### Creator Monetization
-- **90 / 10 Revenue Split** — Creators keep 90% of every paid sale with zero recurring subscription fees.
-- **Stripe Connect Payouts** — Creators onboard through Stripe Connect Express for destination-charge splits, balance tracking, configurable payout thresholds, and withdrawals.
-- **Earnings & Analytics Dashboard** — Track views, sales volume, cumulative earnings, daily performance trends, and itemized transaction histories.
-- **Promotions & Creator Trust** — Platform coupon support, creator identity verification workflows, and custom creator badges.
+- **90 / 10 Split** — Creators keep 90% of every paid sale with zero subscriptions.
+- **Stripe Connect Payouts** — Express onboarding, automated splits, balance tracking, and withdrawals.
+- **Earnings & Analytics** — Views, sales, growth trends, revenue summaries, and transaction history.
+- **Coupons & Verification** — Platform coupons, creator verification, and custom badges.
 
 ### Platform
-- **Passwordless Email OTP Authentication** — Frictionless 6-digit email verification sign-in backed by persistent server-side sessions.
-- **Shopping Cart & Embedded Checkout** — Multi-item cart drawer and embedded Stripe Elements checkout supporting saved cards (via SetupIntents), automatic receipts, and printable order invoices.
-- **Reviews & Ratings** — Verified buyer reviews and ratings displayed across product pages and creator storefronts.
-- **Content Access & Order Management** — Dedicated buyer order history with an in-app file viewer modal, direct downloads, unlocked links/text, and redeemed gift code preservation.
-- **Disputes, Support & Moderation** — Threaded buyer/seller dispute resolution, refund and chargeback synchronization, support tickets with appeals, and a full admin moderation console.
-- **Responsive Dark-First Interface** — Crafted for desktop and mobile browsers, complemented by an Expo / React Native companion mobile workspace.
+- **Email OTP Sign-In** — Passwordless 6-digit email verification with persistent sessions.
+- **Cart & Checkout** — Multi-item cart drawer, embedded Stripe Elements checkout, saved cards, receipts, and invoices.
+- **Reviews & Access** — Buyer reviews and ratings, order history, in-app file viewer, and instant unlocks.
+- **Disputes & Support** — Threaded dispute resolution, refund/chargeback sync, support tickets, appeals, and moderation tools.
 
 ### Security
-- **Rate-Limited OTP Authentication** — Sliding-window per-email and per-IP rate limiting protects OTP generation and verification against brute-force and abuse.
-- **JWT & Active Session Validation** — Signed `HS256` JWT tokens are validated against active database sessions on authenticated requests, supporting immediate session revocation and account status enforcement (bans, suspensions, and locks).
-- **Purchase-Gated Access Control** — Locked files, text, links, and gift codes are protected behind server-side authorization and verified purchase checks.
-- **PCI-Scoped Payment Processing** — Card details are collected client-side through Stripe Elements and processed by Stripe; incoming Stripe webhooks are cryptographically verified via `stripe-signature`.
-- **Edge & Operational Safeguards** — Strict CORS origin allowlisting, HTTPS edge routing through Cloudflare, and admin audit logging for moderation actions.
+- **Rate-Limited OTP** — Sliding-window per-email and per-IP rate limiting on OTP requests and verification.
+- **JWT + Active Sessions** — `HS256` tokens validated against live database sessions with instant revocation and moderation enforcement.
+- **Purchase-Gated Content** — Server-side authorization verifying ownership before unlocking files, links, text, or codes.
+- **Stripe & Edge Protection** — Client-side Stripe Elements card handling, `stripe-signature` webhook verification, CORS allowlisting, Cloudflare HTTPS routing, and admin audit logs.
 
 ---
 
