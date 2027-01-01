@@ -11,7 +11,7 @@
 <p><strong>Upload. Lock. Share. Earn.</strong></p>
 
 <p>
-  An independently developed and maintained full-stack creator monetization platform for uploading, locking, selling, and securely sharing digital content through clean, customizable links — where creators keep <strong>90% of every sale</strong>, free forever.
+  An independently developed and maintained full-stack creator monetization platform.
 </p>
 
 <p>
